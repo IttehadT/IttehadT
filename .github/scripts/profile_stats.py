@@ -1,12 +1,11 @@
 """Refresh the GitHub profile from the public data available to GitHub Actions."""
-from collections import Counter
 from datetime import date, datetime, timedelta, timezone
-from html import escape
+from html import escape, unescape
 import json
 import os
+import re
 from pathlib import Path
 import time
-from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -19,7 +18,10 @@ query Profile($cursor: String) {
     repositories(first: 100, after: $cursor, privacy: PUBLIC, ownerAffiliations: [OWNER]) {
       totalCount
       pageInfo { hasNextPage endCursor }
-      nodes { isFork primaryLanguage { name } }
+      nodes {
+        isFork
+        languages(first: 100) { nodes { name } pageInfo { hasNextPage } }
+      }
     }
   }
   search(type: ISSUE, first: 1, query: "author:IttehadT is:pr is:public") { issueCount }
@@ -71,15 +73,19 @@ def collect(today, fetch=graphql):
     user = data["user"]
     repos = count(user["repositories"]["totalCount"])
     first_year = date.fromisoformat(user["createdAt"][:10]).year
-    languages = Counter()
+    languages = set()
     seen = 0
     cursors = set()
     while True:
         page = user["repositories"]
         for node in page["nodes"]:
             seen += 1
-            if not node["isFork"] and node["primaryLanguage"]:
-                languages[node["primaryLanguage"]["name"]] += 1
+            if node["isFork"]:
+                continue
+            detected = node["languages"]
+            if detected["pageInfo"]["hasNextPage"]:
+                raise ValueError("Incomplete language list")
+            languages.update(item["name"] for item in detected["nodes"])
         info = page["pageInfo"]
         if not info["hasNextPage"]:
             break
@@ -173,22 +179,22 @@ def render(stats, root=ROOT):
     ]
     # A line break before a source tag would close the picture in GitHub Markdown.
     block = ["".join(picture)]
-    if languages:
-        links = []
-        for name, number in sorted(languages.items(), key=lambda item: (-item[1], item[0])):
-            lang = quote(name.lower(), safe="")
-            url = f"https://github.com/IttehadT?tab=repositories&amp;type=source&amp;language={lang}"
-            links.append(f'<a href="{url}">{escape(name)} · {number}</a>')
-        block.extend(["", "<details>", "<summary>Public repository languages</summary>", "",
-                      "Primary languages of public repositories, excluding forks.", "",
-                      " &nbsp; ".join(links), "", "</details>"])
-
     readme = root / "README.md"
     original = readme.read_text(encoding="utf-8")
     if original.count(START) != 1 or original.count(END) != 1 or original.index(START) >= original.index(END):
         raise ValueError("Expected exactly one profile stats section")
     prefix, _, rest = original.partition(START)
-    suffix = rest.partition(END)[2]
+    previous, _, suffix = rest.partition(END)
+
+    # Keep a cumulative list of languages used across projects. The built-in
+    # workflow token cannot inspect other private repositories. Retain their
+    # aggregated names from the source scan and add public discoveries daily.
+    known = {unescape(name) for name in re.findall(r"<code>([^<]+)</code>", previous)}
+    names = sorted(known.union(languages), key=str.casefold)
+    if names:
+        tags = " ".join(f"<code>{escape(name)}</code>" for name in names)
+        block.extend(["", f"**Languages across projects** · {len(names)}", "", tags])
+
     files[readme] = prefix + START + "\n" + "\n".join(block) + "\n" + END + suffix
     return files
 

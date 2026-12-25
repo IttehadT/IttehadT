@@ -1,11 +1,11 @@
 <!-- Profile README for IttehadT. All artwork is stored with this profile. -->
 <picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/developer-still-mobile-dark.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/developer-still-mobile-light.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/developer-still-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/developer-still-light.svg"><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/developer-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/developer-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/developer-dark.svg"><img width="100%" alt="Ittehad Ahmed Tausif · Software engineer · Networking, cybersecurity and DevOps · A developer in a hoodie and headphones working on a laptop" src="./assets/developer-light.svg"></picture>
 
-<p>
-  <a href="https://www.linkedin.com/in/ittehadahmedtausif"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img width="128" alt="LinkedIn" src="./assets/linkedin-light.svg"></picture></a>&nbsp;
-  <a href="https://github.com/IttehadT"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/github-dark.svg"><img width="128" alt="GitHub" src="./assets/github-light.svg"></picture></a>&nbsp;
-  <a href="mailto:ittehad.ahmed.tausif@g.bracu.ac.bd"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email-dark.svg"><img width="128" alt="Email Ittehad Ahmed Tausif" src="./assets/email-light.svg"></picture></a>&nbsp;
-  <a aria-disabled="true" title="CV download is disabled"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cv-dark.svg"><img width="128" alt="Download CV (disabled)" src="./assets/cv-light.svg"></picture></a>
+<p align="center">
+  <a aria-disabled="true" title="Portfolio is disabled"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/portfolio-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/portfolio-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img alt="Portfolio (disabled)" src="./assets/portfolio-light.svg"></picture></a>
+  <a href="https://github.com/IttehadT"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/github-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/github-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/github-dark.svg"><img alt="GitHub" src="./assets/github-light.svg"></picture></a>
+  <a href="https://www.linkedin.com/in/ittehadahmedtausif"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/linkedin-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/linkedin-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img alt="LinkedIn" src="./assets/linkedin-light.svg"></picture></a>
+  <a href="mailto:ittehad.ahmed.tausif@g.bracu.ac.bd"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email-dark.svg"><img alt="Email Ittehad Ahmed Tausif" src="./assets/email-light.svg"></picture></a>&nbsp;<a aria-disabled="true" title="Download CV is disabled"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cv-dark.svg"><img alt="Download CV (disabled)" src="./assets/cv-light.svg"></picture></a>
 </p>
 
 **I’m a hacker turned software engineer.** I build backend systems for scale. I trace requests from DNS to the database to find bottlenecks and limit what each service can access.
@@ -66,11 +66,7 @@ One handle for a personal subdomain, portfolio and inbox.
 
 **Engineering toolkit**
 
-<img src="./assets/network.svg" width="20" height="20" align="absmiddle" alt=""> **Networking & DevOps** · DNS, Nginx, Linux, Docker, Oracle Cloud, GitHub Actions  
-<img src="./assets/shield.svg" width="20" height="20" align="absmiddle" alt=""> **Application security** · OAuth, access control, session management, Spring Security  
-<img src="./assets/terminal.svg" width="20" height="20" align="absmiddle" alt=""> **Languages** · TypeScript, Python, Java, C++, JavaScript, SQL  
-<img src="./assets/compute.svg" width="20" height="20" align="absmiddle" alt=""> **Frameworks** · Spring Boot, FastAPI, Express, Next.js, React  
-<img src="./assets/data.svg" width="20" height="20" align="absmiddle" alt=""> **Data systems** · PostgreSQL, MySQL, TiDB, Redis, MongoDB
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/toolkit-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/toolkit-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg"><img width="100%" alt="Networking &amp; DevOps · DNS, NGINX, Linux, Docker, Oracle Cloud, GitHub Actions. Application security · OAuth, Access control, Session management, Spring Security. Languages · TypeScript, Python, Java, C++, JavaScript, SQL. Frameworks · Spring Boot, FastAPI, Express, Next.js, React. Data systems · PostgreSQL, MySQL, TiDB, Redis, MongoDB." src="./assets/toolkit-light.svg"></picture>
 
 ---
 
@@ -90,12 +86,7 @@ I teach robotics at **Octobrain** and mentor students on BRAC University’s **F
 <!-- profile-stats:start -->
 <a href="https://github.com/IttehadT?tab=overview"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/activity-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img width="100%" alt="GitHub stats · 1,459 contributions · 27-day longest streak · 20 public repositories · 7 public pull requests" src="./assets/activity-light.svg"></picture></a>
 
-<details>
-<summary>Public repository languages</summary>
+**Languages across projects** · 12
 
-Primary languages of public repositories, excluding forks.
-
-<a href="https://github.com/IttehadT?tab=repositories&amp;type=source&amp;language=python">Python · 5</a> &nbsp; <a href="https://github.com/IttehadT?tab=repositories&amp;type=source&amp;language=html">HTML · 3</a> &nbsp; <a href="https://github.com/IttehadT?tab=repositories&amp;type=source&amp;language=java">Java · 1</a>
-
-</details>
+<code>C</code> <code>CSS</code> <code>Dockerfile</code> <code>HTML</code> <code>Java</code> <code>JavaScript</code> <code>MDX</code> <code>PowerShell</code> <code>Python</code> <code>SCSS</code> <code>SQL</code> <code>TypeScript</code>
 <!-- profile-stats:end -->
