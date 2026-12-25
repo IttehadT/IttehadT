@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="782" viewBox="0 0 680 782" role="img" aria-labelledby="name desc">
+<title id="name">Circuit Simulator · From a wire connection to a voltage reading</title>
+<desc id="desc">Breadboard. IC pins. Schematic. Shared circuit model All three views use the same connections. Local API Check the request origin and payload size. DC solver Calculate node voltages. Instruments Show channel and multimeter readings. Automated tests Compare all eight input combinations.</desc>
+<style>
+svg{--page:#fafbfd;--tile:#fff;--ink:#161b24;--note:#424b5b;--line:#d0d6df;--accent:#bd1233;--hot:#fff0f3;--dot:#d2d8df}
+@media (prefers-color-scheme:dark){
+  svg{--page:#10131b;--tile:#1a1e28;--ink:#f8f8fd;--note:#c5ccda;--line:#394356;--accent:#ff637b;--hot:#3a1c29;--dot:#3e4859}
+}
+text{font-family:Arial,Helvetica,sans-serif;text-anchor:middle;fill:var(--ink);font-kerning:normal}
+.h{font-size:36px;font-weight:700;letter-spacing:-1px;text-anchor:start}
+.by{font-family:'Courier New',monospace;fill:var(--accent);font-size:17px;font-weight:700;letter-spacing:1px;text-anchor:end}
+.subtitle{font-size:21px;fill:var(--note);text-anchor:start}
+.node{fill:var(--tile);stroke:var(--line);stroke-width:1.8}
+.focus{fill:var(--hot);stroke:var(--accent);stroke-width:2}
+.t{font-size:24px;font-weight:700;letter-spacing:-.35px}
+.s{font-size:20px;fill:var(--note)}
+.link{stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round;fill:none}
+</style>
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.1" fill="var(--dot)"/></pattern></defs>
+<rect width="680" height="782" fill="var(--page)"/><rect y="119" width="680" height="663" fill="url(#grid)" opacity=".62"/><path d="M28 117H652" stroke="var(--line)"/><g transform="translate(28 28) scale(1.49)" fill="none"><path d="M6 6h12v12H6zM9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4m-12-5h4v4h-4Z" stroke="var(--accent)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g><text class="h" x="78" y="57">Circuit Simulator</text><text class="by" x="650" y="53">IttehadT</text><text class="subtitle" x="30" y="96">From a wire connection to a voltage reading</text>
+<path d="M335 238l5 6 5-6" class="link"/><path class="link" d="M126 221H554 221M126 200V221M340 200V221M554 200V221M340 221V244"/><circle fill="var(--accent)" cx="340" cy="221" r="4.5"/><path class="link" d="M340 332V376"/><path d="M335 370l5 6 5-6" class="link"/><path class="link" d="M340 464V508"/><path d="M335 502l5 6 5-6" class="link"/><path d="M173 634l5 6 5-6" class="link"/><path d="M497 634l5 6 5-6" class="link"/><path class="link" d="M178 617H502 617M340 596V617M178 617V640M502 617V640"/><circle fill="var(--accent)" cx="340" cy="617" r="4.5"/>
+<g><rect class="node" x="28" y="137" width="196" height="63" rx="15"/><text class="t" x="126" y="176.5">Breadboard</text></g><g><rect class="node" x="242" y="137" width="196" height="63" rx="15"/><text class="t" x="340" y="176.5">IC pins</text></g><g><rect class="node" x="456" y="137" width="196" height="63" rx="15"/><text class="t" x="554" y="176.5">Schematic</text></g><g><rect class="focus" x="74" y="246" width="532" height="86" rx="15"/><text class="t" x="340" y="284.0">Shared circuit model</text><text class="s" x="340" y="309.0">All three views use the same connections</text></g><g><rect class="node" x="74" y="378" width="532" height="86" rx="15"/><text class="t" x="340" y="416.0">Local API</text><text class="s" x="340" y="441.0">Check the request origin and payload size</text></g><g><rect class="node" x="74" y="510" width="532" height="86" rx="15"/><text class="t" x="340" y="548.0">DC solver</text><text class="s" x="340" y="573.0">Calculate node voltages</text></g><g><rect class="node" x="27" y="642" width="302" height="110" rx="15"/><text class="t" x="178" y="679.0">Instruments</text><text class="s" x="178" y="704.0">Show channel and</text><text class="s" x="178" y="730.0">multimeter readings</text></g><g><rect class="node" x="351" y="642" width="302" height="110" rx="15"/><text class="t" x="502" y="679.0">Automated tests</text><text class="s" x="502" y="704.0">Compare all eight</text><text class="s" x="502" y="730.0">input combinations</text></g>
+</svg>
