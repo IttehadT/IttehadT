@@ -1,23 +1,160 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="650" viewBox="0 0 680 650" role="img" aria-labelledby="name desc">
-<title id="name">CRABU · Shared scheduling design for three clients</title>
-<desc id="desc">Web app. Mobile app. AI assistant. Shared access checks Verify identity, permissions and ownership. Scheduling service Read sections, generate options and save a choice. Course catalog One snapshot updates eight tables together. Student schedules Each student controls their own saved routines.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1140" viewBox="0 0 1280 1140" role="img" aria-labelledby="title desc">
+<title id="title">CRABU platform architecture</title>
+<desc id="desc">Ask CRABU routes ordinary chat to a direct reply. Feature requests from its AI planner, Next.js web routes, the MCP server and the versioned API pass through authentication and authorization. ChatGPT, Claude and Gemini use MCP. Desktop and mobile apps use the API. Shared services handle routine generation, section availability, saved routines and campus features. A common data access layer connects to TiDB, file storage and course data sources.</desc>
 <style>
-svg{--page:#fafbfd;--tile:#fff;--ink:#161b24;--note:#424b5b;--line:#d0d6df;--accent:#bd1233;--hot:#fff0f3;--dot:#d2d8df}
-@media (prefers-color-scheme:dark){
-  svg{--page:#10131b;--tile:#1a1e28;--ink:#f8f8fd;--note:#c5ccda;--line:#394356;--accent:#ff637b;--hot:#3a1c29;--dot:#3e4859}
+svg{--page:#f7f8fa;--sheet:#fff;--ink:#151923;--body:#444d5b;--line:#cbd1dc;--link:#667182;--red:#bb1235;--inverse:#fff;--redbox:#a91535;--main:#1c212d;--accent:#bd1537;--muted:#eff2f6;--violet:#622ac2;--vbg:#efe9ff;--vline:#b09ce2;--blue:#144fb4;--bbg:#e5efff;--bline:#96b7ee}
+@media(prefers-color-scheme:dark){
+ svg{--page:#0e1118;--sheet:#191e29;--ink:#f7f8fb;--body:#c7ced9;--line:#394354;--link:#9aa6b9;--red:#ff617b;--redbox:#a71535;--main:#283344;--accent:#ff637d;--muted:#202837;--violet:#d0b8ff;--vbg:#2b2045;--vline:#7553ab;--blue:#a8ceff;--bbg:#142a48;--bline:#456c9e}
 }
-text{font-family:Arial,Helvetica,sans-serif;text-anchor:middle;fill:var(--ink);font-kerning:normal}
-.h{font-size:36px;font-weight:700;letter-spacing:-1px;text-anchor:start}
-.by{font-family:'Courier New',monospace;fill:var(--accent);font-size:17px;font-weight:700;letter-spacing:1px;text-anchor:end}
-.subtitle{font-size:21px;fill:var(--note);text-anchor:start}
-.node{fill:var(--tile);stroke:var(--line);stroke-width:1.8}
-.focus{fill:var(--hot);stroke:var(--accent);stroke-width:2}
-.t{font-size:24px;font-weight:700;letter-spacing:-.35px}
-.s{font-size:20px;fill:var(--note)}
-.link{stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round;fill:none}
+text{font-family:Arial,Helvetica,sans-serif;fill:var(--ink);font-kerning:normal}
+rect{stroke-width:1.8}
+.bg{fill:var(--page)}.card{fill:var(--sheet);stroke:var(--line)}.quiet{fill:var(--muted);stroke:var(--line)}
+.logo{fill:var(--redbox)}.accent{stroke:var(--accent)}.on{stroke:#fff}
+.icon{stroke-linejoin:round;stroke-linecap:round;stroke-width:1.85;fill:none}
+.name{font-size:42px;font-weight:700;letter-spacing:-1.3px}
+.brand{font-size:20px;font-weight:700;fill:var(--red);letter-spacing:.5px}
+.route{fill:var(--muted);stroke:var(--line)}
+.mcp{fill:var(--vbg);stroke:var(--vline)}.api{fill:var(--bbg);stroke:var(--bline)}
+.label{font-size:24px;font-weight:700;letter-spacing:-.55px}
+.note{font-size:20px;fill:var(--body);letter-spacing:-.15px}
+.line{stroke:var(--link);stroke-width:2.75;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.point{fill:var(--link)}
+.tier{font-size:27px;font-weight:700;letter-spacing:-.6px}
+.secure{fill:var(--redbox)}.service{fill:var(--main)}
+.white{fill:#fff}.purple{fill:var(--violet)}.blue{fill:var(--blue)}
+.hair{stroke:var(--line);stroke-width:1.5}
 </style>
-<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.1" fill="var(--dot)"/></pattern></defs>
-<rect width="680" height="650" fill="var(--page)"/><rect y="119" width="680" height="531" fill="url(#grid)" opacity=".62"/><path d="M28 117H652" stroke="var(--line)"/><g transform="translate(28 28) scale(1.49)" fill="none"><path d="M2.5 19V5.5a1 1 0 0 1 1-1H9l2.5 3H20a1.5 1.5 0 0 1 1.5 1.5v10a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1Zm0-8.5h19" stroke="var(--accent)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g><text class="h" x="78" y="57">CRABU</text><text class="by" x="650" y="53">IttehadT</text><text class="subtitle" x="30" y="96">Shared scheduling design for three clients</text>
-<path d="M335 238l5 6 5-6" class="link"/><path class="link" d="M126 221H554 221M126 200V221M340 200V221M554 200V221M340 221V244"/><circle fill="var(--accent)" cx="340" cy="221" r="4.5"/><path class="link" d="M340 332V376"/><path d="M335 370l5 6 5-6" class="link"/><path d="M173 502l5 6 5-6" class="link"/><path d="M497 502l5 6 5-6" class="link"/><path class="link" d="M178 485H502 485M340 464V485M178 485V508M502 485V508"/><circle fill="var(--accent)" cx="340" cy="485" r="4.5"/>
-<g><rect class="node" x="28" y="137" width="196" height="63" rx="15"/><text class="t" x="126" y="176.5">Web app</text></g><g><rect class="node" x="242" y="137" width="196" height="63" rx="15"/><text class="t" x="340" y="176.5">Mobile app</text></g><g><rect class="node" x="456" y="137" width="196" height="63" rx="15"/><text class="t" x="554" y="176.5">AI assistant</text></g><g><rect class="focus" x="74" y="246" width="532" height="86" rx="15"/><text class="t" x="340" y="284.0">Shared access checks</text><text class="s" x="340" y="309.0">Verify identity, permissions and ownership</text></g><g><rect class="node" x="74" y="378" width="532" height="86" rx="15"/><text class="t" x="340" y="416.0">Scheduling service</text><text class="s" x="340" y="441.0">Read sections, generate options and save a choice</text></g><g><rect class="node" x="27" y="510" width="302" height="110" rx="15"/><text class="t" x="178" y="547.0">Course catalog</text><text class="s" x="178" y="572.0">One snapshot updates</text><text class="s" x="178" y="598.0">eight tables together</text></g><g><rect class="node" x="351" y="510" width="302" height="110" rx="15"/><text class="t" x="502" y="547.0">Student schedules</text><text class="s" x="502" y="572.0">Each student controls</text><text class="s" x="502" y="598.0">their own saved routines</text></g>
+<rect x="0" y="0" width="1280" height="1140" rx="0" class="bg"/>
+<rect x="36" y="30" width="57" height="57" rx="15" class="logo"/>
+<path class="icon on" transform="translate(47 41) scale(1.45833)" d="M2 7 12 2l10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5"/>
+<text x="113" y="73" class="name" text-anchor="start">CRABU platform architecture</text>
+<text x="1244" y="66" class="brand" text-anchor="end">crabu.org</text>
+<path class="hair" d="M36 115H1244"/>
+<g id="ask">
+<rect x="36" y="146" width="216" height="126" rx="17" class="card"/>
+<path class="icon accent" transform="translate(129.5 160.5) scale(1.20833)" d="M6 18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8l-6 4v-4Zm1-10h10M7 13h6"/>
+<text x="144" y="220" class="label" text-anchor="middle">Ask CRABU</text>
+<text x="144" y="251" class="note" text-anchor="middle">Student chat</text>
+</g>
+<g id="link-ask-planner"><path class="line" d="M144 273 V307"/><path class="point" d="M137 303h14l-7 12z"/></g>
+<g id="web">
+<rect x="268" y="146" width="216" height="126" rx="17" class="card"/>
+<path class="icon accent" transform="translate(361.5 160.5) scale(1.20833)" d="M4 3h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM2 9h20M5.5 6h.25M9 6h.25"/>
+<text x="376" y="220" class="label" text-anchor="middle">Web app</text>
+<text x="376" y="251" class="note" text-anchor="middle">Next.js</text>
+</g>
+<g id="link-web-routes"><path class="line" d="M376 273 V307"/><path class="point" d="M369 303h14l-7 12z"/></g>
+<g id="assistants">
+<rect x="500" y="146" width="280" height="126" rx="17" class="card"/>
+<path class="icon accent" transform="translate(625.5 160.5) scale(1.20833)" d="M5 7h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2ZM12 7V3H9M8 12v3m8-3v3M1 12v3m22-3v3"/>
+<text x="640" y="220" class="label" text-anchor="middle">AI assistants</text>
+<text x="640" y="251" class="note" text-anchor="middle">ChatGPT · Claude · Gemini</text>
+</g>
+<g id="link-assistants-mcp"><path class="line" d="M640 273 V307"/><path class="point" d="M633 303h14l-7 12z"/></g>
+<g id="desktop">
+<rect x="796" y="146" width="208" height="126" rx="17" class="card"/>
+<path class="icon accent" transform="translate(885.5 160.5) scale(1.20833)" d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM12 17v4M7 21h10"/>
+<text x="900" y="220" class="label" text-anchor="middle">Desktop apps</text>
+<text x="900" y="251" class="note" text-anchor="middle">Windows · macOS</text>
+</g>
+<g id="link-desktop-api"><path class="line" d="M900 273 V307"/><path class="point" d="M893 303h14l-7 12z"/></g>
+<g id="mobile">
+<rect x="1020" y="146" width="224" height="126" rx="17" class="card"/>
+<path class="icon accent" transform="translate(1117.5 160.5) scale(1.20833)" d="M7 1.7h10A2 2 0 0 1 19 3.7v16.6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3.7a2 2 0 0 1 2-2ZM10 19h4M10 5h4"/>
+<text x="1132" y="220" class="label" text-anchor="middle">Mobile apps</text>
+<text x="1132" y="251" class="note" text-anchor="middle">Android · iOS · iPadOS</text>
+</g>
+<g id="link-mobile-api"><path class="line" d="M1132 273 V307"/><path class="point" d="M1125 303h14l-7 12z"/></g>
+<g id="planner">
+<rect x="36" y="318" width="216" height="72" rx="17" class="route"/>
+<text x="144" y="362" class="label" text-anchor="middle">AI planner</text>
+</g>
+<g id="routes">
+<rect x="268" y="318" width="216" height="72" rx="17" class="route"/>
+<text x="376" y="362" class="label" text-anchor="middle">Web routes</text>
+</g>
+<g id="mcp">
+<rect x="500" y="318" width="280" height="72" rx="17" class="mcp"/>
+<text x="640" y="362" class="label purple" text-anchor="middle">MCP server</text>
+</g>
+<g id="api">
+<rect x="796" y="318" width="448" height="72" rx="17" class="api"/>
+<text x="1020" y="362" class="label blue" text-anchor="middle">Versioned API</text>
+</g>
+<g id="link-planner-chat"><path class="line" d="M126 391 V447"/><path class="point" d="M119 443h14l-7 12z"/></g>
+<g id="link-planner-security"><path class="line" d="M211 391 V413 Q211 424 222 424 H294 Q305 424 305 435 V447"/><path class="point" d="M298 443h14l-7 12z"/></g>
+<g id="link-routes-security"><path class="line" d="M376 391 V447"/><path class="point" d="M369 443h14l-7 12z"/></g>
+<g id="link-mcp-security"><path class="line" d="M640 391 V447"/><path class="point" d="M633 443h14l-7 12z"/></g>
+<g id="link-api-security"><path class="line" d="M1020 391 V447"/><path class="point" d="M1013 443h14l-7 12z"/></g>
+<g id="chat">
+<rect x="36" y="458" width="216" height="106" rx="17" class="card"/>
+<text x="144" y="504" class="label" text-anchor="middle">Chat reply</text>
+<text x="144" y="536" class="note" text-anchor="middle">No tool call</text>
+</g>
+<g id="security">
+<rect x="268" y="458" width="976" height="106" rx="17" class="secure"/>
+<path class="icon on" transform="translate(537.5 478.5) scale(1.29167)" d="M12 2c3 2 6 3 9 3v7c0 4-4 8-9 10-5-2-9-6-9-10V5c3 0 6-1 9-3ZM8 12l3 3 5-6"/>
+<text x="579" y="504" class="tier white" text-anchor="start">Authentication &amp; access control</text>
+<text x="756" y="538" class="note white" text-anchor="middle">Check identity, permissions, ownership, inputs and usage limits</text>
+</g>
+<g id="link-security-services"><path class="line" d="M756 565 V580 Q756 591 745 591 H651 Q640 591 640 602 V607"/><path class="point" d="M633 603h14l-7 12z"/></g>
+<g id="services">
+<rect x="36" y="618" width="1208" height="74" rx="17" class="service"/>
+<path class="icon on" transform="translate(473 640) scale(1.25000)" d="M4 2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM4 14h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2ZM6 6h.2M6 18h.2M16 6h2M16 18h2"/>
+<text x="515" y="664" class="tier white" text-anchor="start">Shared feature services</text>
+</g>
+<g id="link-services-generate"><path class="line" d="M181 693 V727"/><path class="point" d="M174 723h14l-7 12z"/></g>
+<g id="generate">
+<rect x="36" y="738" width="290" height="126" rx="17" class="card"/>
+<path class="icon accent" transform="translate(166 751) scale(1.25000)" d="M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2ZM3 10h18M7 2v4m10-4v4M7 14h2m4 0h4M7 17.5h5"/>
+<text x="181" y="811" class="label" text-anchor="middle">Routine generation</text>
+<text x="181" y="842" class="note" text-anchor="middle">Clash checks and ranking</text>
+</g>
+<g id="link-generate-access"><path class="line" d="M181 865 V901"/><path class="point" d="M174 897h14l-7 12z"/></g>
+<g id="link-services-seats"><path class="line" d="M487 693 V727"/><path class="point" d="M480 723h14l-7 12z"/></g>
+<g id="seats">
+<rect x="342" y="738" width="290" height="126" rx="17" class="card"/>
+<path class="icon accent" transform="translate(472 751) scale(1.25000)" d="M5 12V5a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v7M7 16h10M5 19v3m14-3v3M7 16v-3a2.5 2.5 0 0 0-5 0v3a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-3a2.5 2.5 0 0 0-5 0v3"/>
+<text x="487" y="811" class="label" text-anchor="middle">Seat availability</text>
+<text x="487" y="842" class="note" text-anchor="middle">Open seats by section</text>
+</g>
+<g id="link-seats-access"><path class="line" d="M487 865 V901"/><path class="point" d="M480 897h14l-7 12z"/></g>
+<g id="link-services-saved"><path class="line" d="M793 693 V727"/><path class="point" d="M786 723h14l-7 12z"/></g>
+<g id="saved">
+<rect x="648" y="738" width="290" height="126" rx="17" class="card"/>
+<path class="icon accent" transform="translate(778 751) scale(1.25000)" d="M5 4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v18l-7-5-7 5V4zm4 6 2 2 4-4"/>
+<text x="793" y="811" class="label" text-anchor="middle">Saved routines</text>
+<text x="793" y="842" class="note" text-anchor="middle">Review and save a choice</text>
+</g>
+<g id="link-saved-access"><path class="line" d="M793 865 V901"/><path class="point" d="M786 897h14l-7 12z"/></g>
+<g id="link-services-campus"><path class="line" d="M1099 693 V727"/><path class="point" d="M1092 723h14l-7 12z"/></g>
+<g id="campus">
+<rect x="954" y="738" width="290" height="126" rx="17" class="card"/>
+<path class="icon accent" transform="translate(1084 751) scale(1.25000)" d="M2 8 12 2l10 6v2H2V8zm3 5v5m4.7-5v5m4.6-5v5m4.7-5v5M2 21h20"/>
+<text x="1099" y="811" class="label" text-anchor="middle">Campus services</text>
+<text x="1099" y="842" class="note" text-anchor="middle">Free labs and faculty hours</text>
+</g>
+<g id="link-campus-access"><path class="line" d="M1099 865 V901"/><path class="point" d="M1092 897h14l-7 12z"/></g>
+<g id="access">
+<rect x="36" y="912" width="1208" height="74" rx="17" class="quiet"/>
+<text x="640" y="958" class="tier" text-anchor="middle">Data access layer</text>
+</g>
+<g id="link-access-tidb"><path class="line" d="M232 987 V1021"/><path class="point" d="M225 1017h14l-7 12z"/></g>
+<g id="tidb">
+<rect x="36" y="1032" width="392" height="72" rx="17" class="card"/>
+<path class="icon accent" transform="translate(179 1054) scale(1.16667)" d="M3 6c0-5 18-5 18 0S3 11 3 6zm0 0v12c0 5 18 5 18 0V6M3 12c0 5 18 5 18 0"/>
+<text x="252" y="1076" class="label" text-anchor="middle">TiDB</text>
+</g>
+<g id="link-access-files"><path class="line" d="M640 987 V1021"/><path class="point" d="M633 1017h14l-7 12z"/></g>
+<g id="files">
+<rect x="444" y="1032" width="392" height="72" rx="17" class="card"/>
+<path class="icon accent" transform="translate(554 1054) scale(1.16667)" d="M2 7V5a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7zm0 3h20"/>
+<text x="660" y="1076" class="label" text-anchor="middle">File storage</text>
+</g>
+<g id="link-access-sources"><path class="line" d="M1048 987 V1021"/><path class="point" d="M1041 1017h14l-7 12z"/></g>
+<g id="sources">
+<rect x="852" y="1032" width="392" height="72" rx="17" class="card"/>
+<path class="icon accent" transform="translate(914 1054) scale(1.16667)" d="M12 6c-3-2-6-2.5-10-2v15c4-.5 7 0 10 2 3-2 6-2.5 10-2V4c-4-.5-7 0-10 2v15"/>
+<text x="1068" y="1076" class="label" text-anchor="middle">Course data sources</text>
+</g>
 </svg>
