@@ -10,7 +10,9 @@
 
 **I’m a hacker turned software engineer.** I build backend systems for scale. I trace requests from DNS to the database to find bottlenecks and limit what each service can access.
 
-## <img src="./assets/projects.svg" width="23" height="23" align="absmiddle" alt=""> Projects
+---
+
+<img src="./assets/projects.svg" width="23" height="23" align="absmiddle" alt=""> **Projects**
 
 <a href="https://www.crabu.org/"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/crabu-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/crabu-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/crabu-dark.svg"><img width="100%" alt="CRABU · All-in-one platform for BRAC University students · ~400 users" src="./assets/crabu-light.svg"></picture></a>
 
@@ -53,29 +55,16 @@ One handle for a personal subdomain, portfolio and inbox.
 - **Password resets** automatically revoke sessions across devices.
 - **Version checks** stop a sign-in if the password changed while the server was validating it.
 
-<details>
-<summary>More projects</summary>
+---
 
-**Buniyadi** helps founders shape a brand and prepare funding applications.  
-[Visit website](https://buniyadi.vercel.app/) · [GitHub](https://github.com/IttehadT/Buniyadi) · [Architecture](./architecture/buniyadi.svg)
-
-- **Brand analysis** checks AI-generated advice against a structured format.
-- **Application tracking** recalculates progress from tasks and checks ownership before edits.
-
-**NagorikHub** is a rental search prototype for Dhaka.  
-[Visit website](https://ittehadt.github.io/nagorikhub-mvp/) · [GitHub](https://github.com/IttehadT/nagorikhub-mvp) · [Architecture](./architecture/nagorikhub.svg)
-
-- **Area reports** bring rent, utilities, transit and neighborhood safety into one view.
-- The **chat demo** uses local, preset replies and displays user input as plain text.
-
-</details>
-
-## <img src="./assets/pull.svg" width="23" height="23" align="absmiddle" alt=""> Open source
+<img src="./assets/pull.svg" width="23" height="23" align="absmiddle" alt=""> **Open source**
 
 - [**AWS CDK #40225**](https://github.com/aws/aws-cdk/pull/40225) · `Open` Handle trailing dots in Route 53 zone names during cross-account delegation.
 - [**Ansible #13623**](https://github.com/ansible-collections/community.general/pull/13623) · `Open` Let `nsupdate` merge DNS values without replacing existing records.
 
-## <img src="./assets/code.svg" width="23" height="23" align="absmiddle" alt=""> Engineering toolkit
+---
+
+**Engineering toolkit**
 
 <img src="./assets/network.svg" width="20" height="20" align="absmiddle" alt=""> **Networking & DevOps** · DNS, Nginx, Linux, Docker, Oracle Cloud, GitHub Actions  
 <img src="./assets/shield.svg" width="20" height="20" align="absmiddle" alt=""> **Application security** · OAuth, access control, session management, Spring Security  
@@ -83,7 +72,9 @@ One handle for a personal subdomain, portfolio and inbox.
 <img src="./assets/compute.svg" width="20" height="20" align="absmiddle" alt=""> **Frameworks** · Spring Boot, FastAPI, Express, Next.js, React  
 <img src="./assets/data.svg" width="20" height="20" align="absmiddle" alt=""> **Data systems** · PostgreSQL, MySQL, TiDB, Redis, MongoDB
 
-## <img src="./assets/book.svg" width="23" height="23" align="absmiddle" alt=""> Research & teaching
+---
+
+<img src="./assets/book.svg" width="23" height="23" align="absmiddle" alt=""> **Research & teaching**
 
 I study Computer Science and Engineering at **BRAC University**. My main research interests are networking and cybersecurity. I also work with NLP, large language models (LLMs) and retrieval-augmented generation.
 
@@ -96,13 +87,15 @@ I teach robotics at **Octobrain** and mentor students on BRAC University’s **F
 - Finalist at the Impact Dhaka AI Hackathon
 -->
 
-<a href="https://github.com/IttehadT?tab=overview"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/activity-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img width="100%" alt="GitHub stats on 26 December 2026 · 1,439 contributions · 27-day longest streak · 20 public repositories · 7 public pull requests" src="./assets/activity-light.svg"></picture></a>
+<!-- profile-stats:start -->
+<a href="https://github.com/IttehadT?tab=overview"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/activity-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img width="100%" alt="GitHub stats · 1,439 contributions · 27-day longest streak · 20 public repositories · 7 public pull requests" src="./assets/activity-light.svg"></picture></a>
 
 <details>
 <summary>Public repository languages</summary>
 
-GitHub identified a primary language for nine public repositories, excluding forks.
+Primary languages of public repositories, excluding forks.
 
-[Python · 5](https://github.com/IttehadT?tab=repositories&type=source&language=python) &nbsp; [HTML · 3](https://github.com/IttehadT?tab=repositories&type=source&language=html) &nbsp; [Java · 1](https://github.com/IttehadT?tab=repositories&type=source&language=java)
+<a href="https://github.com/IttehadT?tab=repositories&amp;type=source&amp;language=python">Python · 5</a> &nbsp; <a href="https://github.com/IttehadT?tab=repositories&amp;type=source&amp;language=html">HTML · 3</a> &nbsp; <a href="https://github.com/IttehadT?tab=repositories&amp;type=source&amp;language=java">Java · 1</a>
 
 </details>
+<!-- profile-stats:end -->
