@@ -17,9 +17,10 @@
 <a href="https://www.crabu.org/"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/crabu-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/crabu-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/crabu-dark.svg"><img width="100%" alt="CRABU · All-in-one platform for BRAC University students · ~400 users" src="./assets/crabu-light.svg"></picture></a>
 
 **CRABU** brings academics, campus services and shopping together for BRAC University students.  
-[Visit website](https://www.crabu.org/) · [GitHub](https://github.com/IttehadT/CRAB-University) · [Architecture](./architecture/crabu.svg)
+[Visit website](https://www.crabu.org/) · [GitHub](https://github.com/IttehadT/CRAB-University) · [Architecture](./architecture/crabu.svg)&nbsp;·&nbsp;[MCP](./architecture/mcp.svg)
 
 - My **API design** gives web, mobile and AI clients the same scheduling and access rules.
+- The **MCP design** ranks schedules by student preference and prevents duplicate saves on retries.
 - **Catalog sync** updates eight SQL tables from one snapshot in a single transaction.
 - **Automated checks** find vacant labs and close expired section swaps at semester rollover.
 - **Ownership checks** protect saved schedules. Staff tools require a separate role check.
@@ -32,13 +33,6 @@ A virtual electronics lab for wiring circuits and measuring their output.
 - **Automated tests** compare voltages for all eight input combinations across these views.
 - The **local API** rejects cross-origin requests and oversized submissions.
 
-<img src="./assets/mcp.svg" width="20" height="20" align="absmiddle" alt=""> **MCP integrations** · [CRABU](https://www.crabu.org/) · [madethis.cv](https://madethis.cv/)  
-I designed two Model Context Protocol workflows for AI assistants.  
-[GitHub](https://github.com/IttehadT/madethis) · [MCP](https://github.com/IttehadT/madethis/blob/main/docs/PROJECT.md#10-mcp-server) · [API](https://github.com/IttehadT/madethis/blob/main/docs/PROJECT.md#9-api-contract) · [Architecture](./architecture/mcp.svg)
-
-- **CRABU** ranks schedules by student preferences and prevents duplicate saves on retries.
-- **madethis.cv** limits tool permissions and requires owner approval for DNS changes.
-
 <img src="./assets/shop.svg" width="20" height="20" align="absmiddle" alt=""> **Crab Shop**  
 A campus storefront for products and custom services.  
 [Visit website](https://www.crabu.org/shop) · [GitHub](https://github.com/IttehadT/CRAB-University/tree/main/web/src/app/shop) · [Architecture](./architecture/shop.svg)
@@ -49,10 +43,11 @@ A campus storefront for products and custom services.
 
 <img src="./assets/profile.svg" width="20" height="20" align="absmiddle" alt=""> **madethis.cv**  
 One handle for a personal subdomain, portfolio and inbox.  
-[Visit website](https://madethis.cv/) · [GitHub](https://github.com/IttehadT/madethis) · [Architecture](./architecture/madethis.svg)
+[Visit website](https://madethis.cv/) · [GitHub](https://github.com/IttehadT/madethis) · [Architecture](./architecture/madethis.svg)&nbsp;·&nbsp;[MCP](https://github.com/IttehadT/madethis/blob/main/docs/PROJECT.md#10-mcp-server)
 
 - The **routing design** uses one wildcard DNS record for all hosted portfolios.
-- **Password resets** automatically revoke sessions across devices.
+- My **MCP design** lets assistants propose DNS changes. Only the owner can approve them.
+- The [API](https://github.com/IttehadT/madethis/blob/main/docs/PROJECT.md#9-api-contract) revokes sessions across devices after a **password reset**.
 - **Version checks** stop a sign-in if the password changed while the server was validating it.
 
 ---

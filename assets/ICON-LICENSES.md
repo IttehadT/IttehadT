@@ -1,6 +1,6 @@
 # Engineering toolkit icons
 
-The technology marks use [Simple Icons](https://github.com/simple-icons/simple-icons) 16.41.0 under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The Java and OAuth symbols come from [Devicon](https://github.com/devicons/devicon) 2.18.0. Their colors and sizes match the profile. The DNS, access control, session management, SQL and cloud symbols use simple geometric drawings.
+The technology marks use [Simple Icons](https://github.com/simple-icons/simple-icons) 16.41.0 under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The Linux, Docker, Java, PostgreSQL, MySQL and Redis symbols come from [Devicon](https://github.com/devicons/devicon) 2.18.0. The profile uses a custom palette, heavier strokes on small details and simplified drawings for the remaining symbols.
 
 ## Devicon
 
