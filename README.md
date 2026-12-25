@@ -88,7 +88,7 @@ I teach robotics at **Octobrain** and mentor students on BRAC University’s **F
 -->
 
 <!-- profile-stats:start -->
-<a href="https://github.com/IttehadT?tab=overview"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/activity-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img width="100%" alt="GitHub stats · 1,439 contributions · 27-day longest streak · 20 public repositories · 7 public pull requests" src="./assets/activity-light.svg"></picture></a>
+<a href="https://github.com/IttehadT?tab=overview"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/activity-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img width="100%" alt="GitHub stats · 1,459 contributions · 27-day longest streak · 20 public repositories · 7 public pull requests" src="./assets/activity-light.svg"></picture></a>
 
 <details>
 <summary>Public repository languages</summary>
