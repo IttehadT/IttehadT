@@ -79,9 +79,9 @@ I teach robotics at **Octobrain** and mentor students on BRAC University’s **F
 -->
 
 <!-- profile-stats:start -->
-<a href="https://github.com/IttehadT?tab=overview"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/activity-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img width="100%" alt="GitHub stats · 1,469 contributions · 27-day longest streak · 20 public repositories · 7 public pull requests" src="./assets/activity-light.svg"></picture></a>
+<a href="https://github.com/IttehadT?tab=overview"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/activity-mobile-dark.svg"><source media="(max-width: 640px)" srcset="./assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img width="100%" alt="GitHub stats · 1,533 contributions · 27-day longest streak · 20 public repositories · 7 public pull requests" src="./assets/activity-light.svg"></picture></a>
 
-**Languages across projects** · 12
+**Languages across projects** · 14
 
-<code>C</code> <code>CSS</code> <code>Dockerfile</code> <code>HTML</code> <code>Java</code> <code>JavaScript</code> <code>MDX</code> <code>PowerShell</code> <code>Python</code> <code>SCSS</code> <code>SQL</code> <code>TypeScript</code>
+<code>C</code> <code>CSS</code> <code>Dockerfile</code> <code>HTML</code> <code>Java</code> <code>JavaScript</code> <code>MDX</code> <code>PLpgSQL</code> <code>PowerShell</code> <code>Python</code> <code>SCSS</code> <code>Shell</code> <code>SQL</code> <code>TypeScript</code>
 <!-- profile-stats:end -->
